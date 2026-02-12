@@ -1,0 +1,7 @@
+{
+    "lr": 0.15,
+    "cnn": 0.35,
+    "cnn_lstm": 0.1,
+    "bilstm": 0.4,
+    "threshold": 0.6
+}

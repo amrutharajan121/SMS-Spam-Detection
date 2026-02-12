@@ -1,0 +1,25 @@
+
+Model: bilstm_quant.onnx
+Inputs:
+  input_layer_2 | ['unk__177', 100] | tensor(float)
+Outputs:
+  output_0 | ['unk__178', 1] | tensor(float)
+
+Model: cnn_quant.onnx
+Inputs:
+  input_layer | ['unk__46', 100] | tensor(float)
+Outputs:
+  output_0 | ['unk__47', 1] | tensor(float)
+
+Model: cnn_lstm_quant.onnx
+Inputs:
+  input_layer_1 | ['unk__109', 100] | tensor(float)
+Outputs:
+  output_0 | ['unk__110', 1] | tensor(float)
+
+Model: lr_quant.onnx
+Inputs:
+  float_input | [None, 5000] | tensor(float)
+Outputs:
+  output_label | ['unk__0'] | tensor(int64)
+  output_probability | [] | seq(map(int64,tensor(float)))

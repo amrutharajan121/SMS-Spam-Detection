@@ -1,0 +1,20 @@
+# Android / Flutter build
+sms_spam_detector/android/app/build/
+build/
+.gradle/
+
+# Python
+__pycache__/
+venv/
+env/
+
+# ML models
+*.keras
+*.h5
+*.onnx
+
+# APKs
+*.apk
+
+# Logs
+*.log
